@@ -11,7 +11,7 @@
 
 ### 🧑‍💻 About Me
 
-I'm a **Cloud & DevOps Engineer** and **B.Tech graduate in AI & Data Science** from C.K. College of Engineering and Technology (CGPA: 8.5/10). I design and deploy production-grade infrastructure on AWS, build CI/CD pipelines, and containerize applications — all while leveraging **AI coding agents** as an engineering force-multiplier to ship faster without compromising reliability.
+I'm a **Cloud & DevOps Engineer** and **B.Tech graduate in AI & Data Science** from C.K. College of Engineering and Technology (CGPA: 8.39/10). I design and deploy production-grade infrastructure on AWS, build CI/CD pipelines, and containerize applications — all while leveraging **AI coding agents** as an engineering force-multiplier to ship faster without compromising reliability.
 
 - 🔭 Currently working on **cloud infrastructure automation** and **CI/CD pipeline optimization**
 - 🧠 Exploring **agentic workflows**, **RAG systems**, and **MCP integrations**
